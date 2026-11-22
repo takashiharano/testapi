@@ -37,7 +37,7 @@ def build_main_screen():
     html += '<script src="' + ROOT_PATH + 'libs/util.js"></script>'
 
     if 'websys' in sys.modules:
-        html += '<script src="' + ROOT_PATH + 'websys/websys.js"></script>'
+        html += '<script src="' + ROOT_PATH + 'websys/js.cgi"></script>'
         html += '<script src="./?res=js"></script>'
 
     html += '''<script src="main.js"></script>
