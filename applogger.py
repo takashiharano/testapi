@@ -52,7 +52,7 @@ def write_detailed_log(timestamp, info):
     st_message = util.get_status_message(status)
 
     t = util.milli_to_micro(timestamp)
-    dt = util.get_datetime_str(t)
+    dt = util.get_datetime_string(t)
     dt = dt[0:-3]
 
     request_headers = info['request_headers']
